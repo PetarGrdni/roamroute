@@ -6,7 +6,7 @@
 window.ROAMROUTE_CONFIG = {
   "siteName": "RoamRoute",
   "siteDomain": "https://petargrdni.github.io/roamroute",
-  "contactEmail": "[VERIFIED_CONTACT_EMAIL]",
+  "contactEmail": "peroberic@gmail.com",
   "lastChecked": "2026-12-21",
   "travelpayouts": {
     "markerId": "610329",

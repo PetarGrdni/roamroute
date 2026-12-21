@@ -155,6 +155,11 @@ if (PHASE === "ALL") {
     const html = fs.readFileSync(path.join(ROOT, rel), "utf8");
     check(`[T11] Analytics module referenced in ${rel}`, html.includes("js/analytics.js"));
   }
+  // 11. Zero owner/contact placeholders on all 11 HTML pages
+  for (const rel of ALL_HTML) {
+    const html = fs.readFileSync(path.join(ROOT, rel), "utf8");
+    check(`[AT-14] Zero owner placeholders in ${rel}`, !html.includes("[OWNER_") && !html.includes("[VERIFIED_CONTACT_EMAIL]"));
+  }
 }
 
 console.log(`Static checks (${PHASE}): ${passed} passed, ${failures.length} failed.`);
