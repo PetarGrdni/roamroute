@@ -11,11 +11,13 @@
   <meta property="og:title" content="Contact RoamRoute — Editorial & Partner Inquiries" />
   <meta property="og:description" content="Get in touch with RoamRoute for itinerary corrections, travel questions, or affiliate partnership inquiries." />
   <meta property="og:url" content="https://petargrdni.github.io/roamroute/contact.html" />
-  <meta property="og:image" content="https://petargrdni.github.io/roamroute/assets/og-roamroute.svg" />
+  <meta property="og:image" content="https://petargrdni.github.io/roamroute/assets/og-roamroute.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Contact RoamRoute — Editorial & Partner Inquiries" />
   <meta name="twitter:description" content="Get in touch with RoamRoute for itinerary corrections, travel questions, or affiliate partnership inquiries." />
-  <meta name="twitter:image" content="https://petargrdni.github.io/roamroute/assets/og-roamroute.svg" />
+  <meta name="twitter:image" content="https://petargrdni.github.io/roamroute/assets/og-roamroute.png" />
   <link rel="stylesheet" href="css/styles.css" />
   
 </head>
@@ -37,9 +39,11 @@
   <p>Have a correction on a car rental deposit rule, a new road-trip route request, or a brand/affiliate partnership inquiry? Reach our editorial desk directly:</p>
   <div class="card" style="margin:20px 0;">
     <h3>Editorial &amp; Partnerships</h3>
-    <p><strong>Email:</strong> <a href="mailto:hello@roamroute.com">hello@roamroute.com</a></p>
+    <p><strong>Operator / Data Controller:</strong> <code>[OWNER_LEGAL_NAME]</code></p>
+    <p><strong>Postal Address:</strong> <code>[OWNER_POSTAL_ADDRESS]</code></p>
+    <p><strong>Email:</strong> <code>[VERIFIED_CONTACT_EMAIL]</code> <em>(Owner action required: replace with a live, tested inbox before public release.)</em></p>
     <p><strong>Response Time:</strong> Typically within 2 business days.</p>
-    <p><strong>Note for Travelers:</strong> RoamRoute is an independent travel guide, not a booking agency. For changes, refunds, or cancellations on an existing reservation, please contact the booking platform (DiscoverCars, Localrent, GetYourGuide, Viator, Booking.com, etc.) directly using your confirmation email.</p>
+    <p><strong>Note for Travelers:</strong> RoamRoute is an independent travel guide, not a booking agency. For changes, refunds, or cancellations on an existing reservation, please contact the booking platform (Localrent, AutoEurope, Go City, Tiqets, Welcome Pickups, Kiwitaxi, Airalo, Saily, or Booking.com) directly using your confirmation email.</p>
   </div>
 </main>
 <footer class="site-footer">
@@ -72,17 +76,21 @@
     <div class="footer-bottom">
       <span>&copy; 2026 RoamRoute. Independent travel publication.</span>
       <span>Affiliate links may earn a commission at no extra cost to you.</span>
+          <button type="button" class="footer-cookie-btn" data-open-cookie-settings>Cookie Settings</button>
     </div>
   </div>
 </footer>
 <div id="cookie-consent-banner" class="consent-banner" role="dialog" aria-live="polite" aria-label="Cookie preferences">
-  <p>We use optional affiliate &amp; analytics scripts (Travelpayouts Drive and Stay22) only with your consent, in compliance with GDPR/DSGVO and TDDDG. Declining keeps third-party tracking scripts blocked. See our <a href="privacy-policy.html">Privacy Policy</a> and <a href="cookie-policy.html">Cookie Policy</a>.</p>
+  <p>We use optional <strong>Analytics</strong> and <strong>Affiliate Scripts</strong> (Travelpayouts Drive &amp; Stay22) only with your consent (GDPR/DSGVO &amp; TDDDG). Declining keeps all optional tracking scripts blocked. See our <a href="privacy-policy.html">Privacy Policy</a> and <a href="cookie-policy.html">Cookie Policy</a>.</p>
   <div class="consent-actions">
-    <button id="consent-accept" class="consent-btn-accept" type="button">Accept Affiliate &amp; Analytics Scripts</button>
-    <button id="consent-decline" class="consent-btn-decline" type="button">Decline Non-Essential</button>
+    <button id="consent-accept" class="consent-btn-accept" type="button">Accept All</button>
+    <button id="consent-customize" class="consent-btn-customize" type="button">Customize</button>
+    <button id="consent-decline" class="consent-btn-decline" type="button">Decline All</button>
   </div>
 </div>
 <script src="config/affiliate-config.js" defer></script>
+<script src="config/analytics-config.js" defer></script>
+<script src="js/analytics.js" defer></script>
 <script src="js/consent-and-affiliates.js" defer></script>
 </body>
 </html>

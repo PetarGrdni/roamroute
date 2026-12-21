@@ -1,28 +1,47 @@
-# RoamRoute — Master Link Registry
+# RoamRoute Affiliate Link Registry
 
-- **Project:** RoamRoute (`https://petargrdni.github.io/roamroute`)
-- **Travelpayouts Project ID:** `621468` (*Petargrdni*) | **Marker:** `610329`
-- **Stay22:** `lmaid: 6b286fe5a8e2aeb7719176f4` (Nova ON; Travelpayouts Drive Targeted Offers = **OFF**)
-- **Last Verified:** `2026-12-21`
+> **GENERATED FILE — DO NOT EDIT MANUALLY.** Source of truth: `data/affiliate-registry.json`. Run `npm run sync:registry` after updating the registry.
 
-## Aktivni verifikovani linkovi (8)
+- **Last Verified:** 2026-12-21
+- **Travelpayouts Project:** 621468 | **Marker:** 610329
+- **Stay22:** `aid: roamroutetravel`, `lmaid: 6b286fe5a8e2aeb7719176f4` (Nova ON; Drive Targeted Offers OFF)
 
-| # | Brend | Vertikala | Ponuda (URL) | Direktni Affiliate Link | SubID | Stopa / Osnova | Cookie | Očekivana zarada / rez. | Status | Datum provere |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **Go City** | City Pass / Atrakcije | [Rome Pass](https://gocity.com/en/rome) | `https://gocity.tpo.lv/vIgLkeXt` | `site_links_gocity-rome_2026-12` | 3.4–6% (B) | 90d | ~$30 | **aktivan** | 2026-12-21 |
-| 2 | **Localrent.com** | Rent-a-car | [Italy](https://localrent.com/en/italy/) | `https://localrent.tpo.lv/yy4XFuMy` | `site_links_localrent-italy_2026-12` | 7.5–10% eff (50% P) | 30d | ~€21 | **aktivan** | 2026-12-21 |
-| 3 | **AutoEurope (EU, UK)** | Rent-a-car | [AutoEurope EU](https://www.autoeurope.eu/) | `https://autoeurope.tpo.lv/xJu2IyU4` | `site_links_autoeurope-eu_2026-12` | 4.4–8% (neproveren podatak) | 30d | neproveren podatak | **aktivan** | 2026-12-21 |
-| 4 | **Welcome Pickups** | Transferi | [Naples](https://www.welcomepickups.com/naples/) | `https://tpo.lv/JbEIB4Wu` | `site_links_welcomepickups-naples_2026-12` | 8–9% (neproveren podatak) | 45d | neproveren podatak | **aktivan** | 2026-12-21 |
-| 5 | **Kiwitaxi** | Transferi | [Naples Airport](https://kiwitaxi.com/italy/naples+airport) | `https://kiwitaxi.tpo.lv/dO6GO2lf` | `site_links_kiwitaxi-naples_2026-12` | 9–11% (neproveren podatak) | 30d | neproveren podatak | **aktivan** | 2026-12-21 |
-| 6 | **Tiqets** | Ulaznice i ture | [Italy](https://www.tiqets.com/en/italy-c71631/) | `https://tiqets.tpo.lv/kNPDKcE8` | `site_links_tiqets-italy_2026-12` | 3.5–8% (B) | 30d | ~$5.81 (pri 8%) | **aktivan** | 2026-12-21 |
-| 7 | **Airalo** | Putni eSIM | [Europe eSIM](https://www.airalo.com/europe-esim) | `https://airalo.tpo.lv/mpxvSZPD` | `site_links_airalo-europe_2026-12` | 12% (B) | 30d | ~$1.80 | **aktivan** | 2026-12-21 |
-| 8 | **Saily** | Putni eSIM | [Europe eSIM](https://saily.com/esim-europe/) | `https://saily.tpo.lv/OGcjuWBd` | `site_links_saily-europe_2026-12` | 15% (B) | 30d | neproveren podatak | **aktivan** | 2026-12-21 |
+## 1. Active Verified Travelpayouts Direct Links (8)
 
-## Ne koristiti (4 odbijena programa — ponovna prijava od 22.12.2026)
+| Key | Brand | Vertical | Verified Scope | Direct URL | Default SubID | Commission | Cookie |
+|---|---|---|---|---|---|---|---|
+| `gocity` | Go City | tour | Rome, Italy (city pass) | https://gocity.tpo.lv/vIgLkeXt | `site_links_gocity-rome_2026-12` | 3.4–6% (Gross booking value (B)) | 90d |
+| `localrent` | Localrent | car | Italy (Sicily, Campania, nationwide) | https://localrent.tpo.lv/yy4XFuMy | `site_links_localrent-italy_2026-12` | 50% of profit (7.5–10% eff.) (Partner profit share (P)) | 30d |
+| `autoeurope` | AutoEurope (EU, UK) | car | Pan-Europe & UK (including Italy & Portugal) | https://autoeurope.tpo.lv/xJu2IyU4 | `site_links_autoeurope-eu_2026-12` | 4.4–8% (Unverified — owner must confirm in Travelpayouts (M006-T09)) | 30d |
+| `welcomepickups` | Welcome Pickups | transfer | Naples & Amalfi Coast, Italy | https://tpo.lv/JbEIB4Wu | `site_links_welcomepickups-naples_2026-12` | 8–9% (Unverified — owner must confirm in Travelpayouts (M006-T09)) | 45d |
+| `kiwitaxi` | Kiwitaxi | transfer | Naples Airport & Campania, Italy | https://kiwitaxi.tpo.lv/dO6GO2lf | `site_links_kiwitaxi-naples_2026-12` | 9–11% (Unverified — owner must confirm in Travelpayouts (M006-T09)) | 30d |
+| `tiqets` | Tiqets | tour | Italy attractions & tickets | https://tiqets.tpo.lv/kNPDKcE8 | `site_links_tiqets-italy_2026-12` | 3.5–8% (Gross booking value (B)) | 30d |
+| `airalo` | Airalo eSIM | esim | Pan-Europe regional eSIM (42 countries incl. Italy & Portugal) | https://airalo.tpo.lv/mpxvSZPD | `site_links_airalo-europe_2026-12` | 12% (Gross booking value (B)) | 30d |
+| `saily` | Saily eSIM | esim | Pan-Europe regional eSIM (incl. Italy & Portugal) | https://saily.tpo.lv/OGcjuWBd | `site_links_saily-europe_2026-12` | 15% (Gross booking value (B) — owner to confirm renewal/cap terms (M006-T09)) | 30d |
 
-| Brend | Vertikala | Status | Razlog | Aktivna zamena na sajtu | Datum provere |
-|---|---|---|---|---|---|
-| **DiscoverCars** | Rent-a-car | **ne koristiti** | Odbijen u projektu 621468; ponovna prijava od 2026-12-22 | Localrent / AutoEurope | 2026-12-21 |
-| **GetYourGuide** | Ture i atrakcije | **ne koristiti** | Odbijen u projektu 621468; ponovna prijava od 2026-12-22 | Tiqets / Go City | 2026-12-21 |
-| **Viator** | Ture i atrakcije | **ne koristiti** | Odbijen u projektu 621468; ponovna prijava od 2026-12-22 | Tiqets / Go City | 2026-12-21 |
-| **Omio** | Vozovi / busevi | **ne koristiti** | Odbijen u projektu 621468; ponovna prijava od 2026-12-22 | Welcome Pickups / Kiwitaxi | 2026-12-21 |
+## 2. Active Non-tpo.lv Integrations
+
+| Key | Brand | Vertical | Scope & Consent Notes |
+|---|---|---|---|
+| `stay22_hotels` | Booking.com via Stay22 | hotel | Pan-Europe hotels (monetized post-consent via Stay22 LMA; direct deeplink pending M006-T09) |
+
+## 3. Inactive / Unmonetized Programs (Do Not Place as Affiliate CTAs)
+
+| Key | Brand | Status | Notes |
+|---|---|---|---|
+| `airhelp` | AirHelp | inactive | EU261 flight compensation (currently unmonetized — disabled from affiliate CTAs) |
+| `economybookings` | EconomyBookings | inactive | Not connected |
+| `insurance` | Travel Insurance | inactive | Not connected |
+
+## 4. Rejected Programs (0 Active Public HTML References Permitted)
+
+| Key | Brand | Status | Fallback Brand | Reapply Eligible |
+|---|---|---|---|---|
+| `discovercars` | DiscoverCars | rejected_do_not_use | `localrent` | 2026-12-22 |
+| `getyourguide` | GetYourGuide | rejected_do_not_use | `tiqets` | 2026-12-22 |
+| `viator` | Viator | rejected_do_not_use | `tiqets` | 2026-12-22 |
+| `omio` | Omio | rejected_do_not_use | `welcomepickups` | 2026-12-22 |
+
+## 5. Per-Placement SubID Architecture Note
+
+Travelpayouts tpo.lv shortlinks encode SubID server-side at generation time. Never append unsupported query params to tpo.lv URLs. Per-placement attribution is tracked via first-party consent-gated analytics (js/analytics.js) today, and placement-specific tpo.lv URLs can be dropped into each brand's placements.<key>.url slot once generated by the owner in Travelpayouts Link Generator.

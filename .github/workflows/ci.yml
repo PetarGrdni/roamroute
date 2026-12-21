@@ -1,0 +1,32 @@
+name: RoamRoute CI & Acceptance Tests
+
+on:
+  push:
+    branches: [main, "mission-*"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run static checks (links, consent markup, registry drift, rejected brands, SEO)
+        run: npm run test:static
+
+      - name: Install Chromium for Playwright
+        run: npx playwright-core install chromium
+
+      - name: Run Playwright browser acceptance tests (AT-01..AT-06, analytics gating)
+        run: npm run test:browser
