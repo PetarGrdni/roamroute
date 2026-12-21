@@ -136,13 +136,18 @@ if (PHASE === "ALL") {
     check(`[AT-11] Zero rejected brand mentions in ${rel}`, hits.length === 0, hits.join(", "));
   }
 
-  // 9. PNG og:image & twitter:image on all 11 HTML pages (AT-13)
-  check("[AT-13] assets/og-roamroute.png exists", fs.existsSync(path.join(ROOT, "assets/og-roamroute.png")));
+  // 9. Live SVG og:image & twitter:image on all 11 HTML pages (AT-13, zero-cost stabilization)
+  const svgPath = path.join(ROOT, "assets/og-roamroute.svg");
+  check(
+    "[AT-13] assets/og-roamroute.svg exists and is non-empty",
+    fs.existsSync(svgPath) && fs.statSync(svgPath).size > 0
+  );
   for (const rel of ALL_HTML) {
     const html = fs.readFileSync(path.join(ROOT, rel), "utf8");
-    const hasPngOg = html.includes("assets/og-roamroute.png");
-    const hasSvgOg = /property="og:image"[^>]*\.svg|name="twitter:image"[^>]*\.svg/i.test(html);
-    check(`[AT-13] PNG social image in ${rel}`, hasPngOg && !hasSvgOg);
+    const hasSvgOg = html.includes('property="og:image" content="https://petargrdni.github.io/roamroute/assets/og-roamroute.svg"');
+    const hasSvgTwitter = html.includes('name="twitter:image" content="https://petargrdni.github.io/roamroute/assets/og-roamroute.svg"');
+    const hasMissingPng = html.includes("assets/og-roamroute.png");
+    check(`[AT-13] Live SVG social image in ${rel}`, hasSvgOg && hasSvgTwitter && !hasMissingPng);
   }
 
   // 10. Consent-gated analytics script included on all content pages (T11)
