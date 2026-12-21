@@ -19,17 +19,17 @@ window.ROAMROUTE_CONFIG = {
   // 1. Travelpayouts IDs (find in Travelpayouts Dashboard -> Projects -> Tools)
   travelpayouts: {
     markerId: "610329",       // e.g. "543210"
-    websiteProjectId: "REPLACE_WEBSITE_PROJECT_ID",
+    websiteProjectId: "621468",
     socialProjectId: "REPLACE_SOCIAL_PROJECT_ID",
     // Paste your Travelpayouts Drive script URL here once verified in your dashboard:
     // Example: "https://emrldtp.com/XXXXXX.js?t=YYYYYY"
-    driveScriptUrl: "",
+    driveScriptUrl: "https://emrldtp.cc/NjIxNDY4.js?t=621468",
   },
 
   // 2. Stay22 ID (for hands-off hotel monetization via Nova; disable Drive Targeted Offers!)
   stay22: {
-    lmaid: "REPLACE_WITH_YOUR_STAY22_LMAID",       // e.g. "65f1234567890abcdef12345"
-    enableNovaScript: false,                       // Set true once lmaid is set
+    lmaid: "6b286fe5a8e2aeb7719176f4",       // e.g. "65f1234567890abcdef12345"
+    enableNovaScript: true,                       // Set true once lmaid is set
   },
 
   // 3. Brand Deep-Link Base URLs

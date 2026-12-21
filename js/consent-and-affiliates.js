@@ -64,25 +64,24 @@
 
     // 1. Travelpayouts Drive (EN-only Keyword/Recommendation modules supported on this EN site)
     var driveUrl = cfg.travelpayouts && cfg.travelpayouts.driveScriptUrl;
-    if (driveUrl && /^https:\/\//i.test(driveUrl)) {
+    if (driveUrl && /^https:\/\//i.test(driveUrl) && !document.querySelector('script[src="' + driveUrl + '"]')) {
       var tpScript = document.createElement("script");
       tpScript.src = driveUrl;
       tpScript.async = true;
       tpScript.setAttribute("data-noptimize", "1");
       tpScript.setAttribute("data-cfasync", "false");
+      tpScript.setAttribute("data-cmp-ab", "2");
       document.head.appendChild(tpScript);
     }
 
     // 2. Stay22 LMA (Hotels via Nova — ensure Drive Targeted Offers is OFF in Travelpayouts dashboard!)
     var s22 = cfg.stay22;
     if (s22 && s22.enableNovaScript && s22.lmaid && s22.lmaid.indexOf("REPLACE_") !== 0) {
-      window.letmein = window.letmein || function () {
-        (window.letmein.q = window.letmein.q || []).push(arguments);
-      };
+      window.Stay22 = window.Stay22 || {};
+      window.Stay22.params = { lmaID: s22.lmaid };
       var s22Script = document.createElement("script");
-      s22Script.src = "https://scripts.stay22.com/letmeallez.js";
+      s22Script.src = "https://lma.stay22.com/letmeallez.js";
       s22Script.async = true;
-      s22Script.setAttribute("data-lmaid", s22.lmaid);
       document.head.appendChild(s22Script);
     }
   }
