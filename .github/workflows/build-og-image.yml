@@ -1,0 +1,29 @@
+name: Build OG Social Preview PNG
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-og:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - run: npm ci
+      - run: npx playwright-core install chromium
+      - run: node scripts/build-og-image.mjs
+      - name: Commit assets/og-roamroute.png
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/og-roamroute.png
+          if ! git diff --cached --quiet; then
+            git commit -m "M006-T13: Build and commit 1200x630 assets/og-roamroute.png from SVG"
+            git push origin main
+          fi
