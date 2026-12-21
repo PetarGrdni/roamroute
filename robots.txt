@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://petargrdni.github.io/roamroute/sitemap.xml
