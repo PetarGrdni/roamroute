@@ -1,11 +1,14 @@
 /**
- * RoamRoute — GDPR/TDDDG Consent Gate & Dynamic SubID Affiliate Hydrator
- * ----------------------------------------------------------------------
+ * RoamRoute — GDPR/TDDDG Consent Gate & Direct Affiliate Link Hydrator
+ * --------------------------------------------------------------------
  * 1. Blocks third-party monetization scripts (Travelpayouts Drive & Stay22)
  *    until explicit visitor consent is stored in localStorage.
- * 2. Hydrates every <a data-aff-brand="..."> link with structured SubIDs:
- *    <channel>_<dest>_<vertical>_<placement>_<brandCode>
- *    and enforces rel="sponsored noopener nofollow" target="_blank".
+ * 2. Hydrates every <a data-aff-brand="..."> link:
+ *    - If brand has a verified directAffiliateUrl (tpo.lv shortlink), sets href
+ *      directly WITHOUT modifying or appending query params to tpo.lv.
+ *    - If brand is marked rejected_do_not_use with a fallbackBrand, routes to
+ *      the active fallback brand so clicks never leak unmonetized.
+ *    - Enforces rel="sponsored nofollow noopener" and target="_blank".
  */
 (function () {
   "use strict";
@@ -32,6 +35,19 @@
       var brandCfg = cfg.brands && cfg.brands[brandKey];
       if (!brandCfg) continue;
 
+      if (brandCfg.status === "rejected_do_not_use" && brandCfg.fallbackBrand && cfg.brands[brandCfg.fallbackBrand]) {
+        brandCfg = cfg.brands[brandCfg.fallbackBrand];
+      }
+
+      // Direct verified Travelpayouts tpo.lv shortlink: set directly without mangling URL
+      if (brandCfg.directAffiliateUrl) {
+        el.setAttribute("href", brandCfg.directAffiliateUrl);
+        el.setAttribute("data-resolved-subid", brandCfg.defaultSubId || buildSubId(el, brandCfg));
+        el.setAttribute("rel", "sponsored nofollow noopener");
+        el.setAttribute("target", "_blank");
+        continue;
+      }
+
       var customPath = el.getAttribute("data-aff-path") || "";
       var subId = el.getAttribute("data-aff-subid") || buildSubId(el, brandCfg);
 
@@ -53,7 +69,7 @@
         el.setAttribute("href", brandCfg.baseUrl);
       }
 
-      el.setAttribute("rel", "sponsored noopener nofollow");
+      el.setAttribute("rel", "sponsored nofollow noopener");
       el.setAttribute("target", "_blank");
     }
   }
@@ -62,7 +78,7 @@
     if (window.__ROAMROUTE_SCRIPTS_LOADED__) return;
     window.__ROAMROUTE_SCRIPTS_LOADED__ = true;
 
-    // 1. Travelpayouts Drive (EN-only Keyword/Recommendation modules supported on this EN site)
+    // 1. Travelpayouts Drive (Link Switching & Smart Previews; Targeted Offers = OFF)
     var driveUrl = cfg.travelpayouts && cfg.travelpayouts.driveScriptUrl;
     if (driveUrl && /^https:\/\//i.test(driveUrl) && !document.querySelector('script[src="' + driveUrl + '"]')) {
       var tpScript = document.createElement("script");
@@ -74,7 +90,7 @@
       document.head.appendChild(tpScript);
     }
 
-    // 2. Stay22 LMA (Hotels via Nova — ensure Drive Targeted Offers is OFF in Travelpayouts dashboard!)
+    // 2. Stay22 LMA (Hotels via Nova — Drive Targeted Offers MUST remain OFF)
     var s22 = cfg.stay22;
     if (s22 && s22.enableNovaScript && s22.lmaid && s22.lmaid.indexOf("REPLACE_") !== 0) {
       window.Stay22 = window.Stay22 || {};

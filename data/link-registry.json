@@ -1,0 +1,191 @@
+{
+  "project": "RoamRoute",
+  "siteDomain": "https://petargrdni.github.io/roamroute",
+  "travelpayouts": {
+    "projectId": "621468",
+    "projectName": "Petargrdni",
+    "markerId": "610329",
+    "driveScriptUrl": "https://emrldtp.cc/NjIxNDY4.js?t=621468",
+    "driveConfig": {
+      "linkSwitching": true,
+      "smartPreviews": true,
+      "linkRelevantKeywords": false,
+      "insertRecommendations": false,
+      "targetedOffers": false
+    }
+  },
+  "stay22": {
+    "lmaid": "6b286fe5a8e2aeb7719176f4",
+    "aid": "roamroutetravel",
+    "novaEnabled": true
+  },
+  "updatedAt": "2026-12-21",
+  "activeLinks": [
+    {
+      "rank": 1,
+      "key": "gocity",
+      "brand": "Go City",
+      "vertical": "City Pass / Attractions",
+      "offer": "Go City Rome All-Inclusive & Explorer Pass",
+      "targetUrl": "https://gocity.com/en/rome",
+      "affiliateLink": "https://gocity.tpo.lv/vIgLkeXt",
+      "subId": "site_links_gocity-rome_2026-12",
+      "rate": "3.4–6%",
+      "basis": "B (% of gross booking value)",
+      "cookieDays": 90,
+      "expectedEarningsPerBooking": "~$30 (avg order ~$500 at 6%)",
+      "status": "aktivan",
+      "lastPriceCheck": "2026-12-21"
+    },
+    {
+      "rank": 2,
+      "key": "localrent",
+      "brand": "Localrent.com",
+      "vertical": "Car Rental (Low / Zero Deposit)",
+      "offer": "Localrent Italy Car Rental",
+      "targetUrl": "https://localrent.com/en/italy/",
+      "affiliateLink": "https://localrent.tpo.lv/yy4XFuMy",
+      "subId": "site_links_localrent-italy_2026-12",
+      "rate": "7.5–10% eff (50% of commission)",
+      "basis": "P (% of brand commission)",
+      "cookieDays": 30,
+      "expectedEarningsPerBooking": "~€21",
+      "status": "aktivan",
+      "lastPriceCheck": "2026-12-21"
+    },
+    {
+      "rank": 3,
+      "key": "autoeurope",
+      "brand": "AutoEurope (EU, UK)",
+      "vertical": "Car Rental (Major EU/UK Airports)",
+      "offer": "AutoEurope EU & UK Car Rental Comparison",
+      "targetUrl": "https://www.autoeurope.eu/",
+      "affiliateLink": "https://autoeurope.tpo.lv/xJu2IyU4",
+      "subId": "site_links_autoeurope-eu_2026-12",
+      "rate": "4.4–8%",
+      "basis": "neproveren podatak",
+      "cookieDays": 30,
+      "expectedEarningsPerBooking": "neproveren podatak",
+      "status": "aktivan",
+      "lastPriceCheck": "2026-12-21"
+    },
+    {
+      "rank": 4,
+      "key": "welcomepickups",
+      "brand": "Welcome Pickups",
+      "vertical": "Airport Transfers",
+      "offer": "Welcome Pickups Naples Airport Transfer",
+      "targetUrl": "https://www.welcomepickups.com/naples/",
+      "affiliateLink": "https://tpo.lv/JbEIB4Wu",
+      "subId": "site_links_welcomepickups-naples_2026-12",
+      "rate": "8–9%",
+      "basis": "neproveren podatak",
+      "cookieDays": 45,
+      "expectedEarningsPerBooking": "neproveren podatak",
+      "status": "aktivan",
+      "lastPriceCheck": "2026-12-21"
+    },
+    {
+      "rank": 5,
+      "key": "kiwitaxi",
+      "brand": "Kiwitaxi",
+      "vertical": "Airport & Resort Transfers",
+      "offer": "Kiwitaxi Naples Airport Fixed-Rate Transfer",
+      "targetUrl": "https://kiwitaxi.com/italy/naples+airport",
+      "affiliateLink": "https://kiwitaxi.tpo.lv/dO6GO2lf",
+      "subId": "site_links_kiwitaxi-naples_2026-12",
+      "rate": "9–11%",
+      "basis": "neproveren podatak",
+      "cookieDays": 30,
+      "expectedEarningsPerBooking": "neproveren podatak",
+      "status": "aktivan",
+      "lastPriceCheck": "2026-12-21"
+    },
+    {
+      "rank": 6,
+      "key": "tiqets",
+      "brand": "Tiqets",
+      "vertical": "Skip-the-Line Tickets & Attractions",
+      "offer": "Tiqets Italy Landmarks & Museums",
+      "targetUrl": "https://www.tiqets.com/en/italy-c71631/",
+      "affiliateLink": "https://tiqets.tpo.lv/kNPDKcE8",
+      "subId": "site_links_tiqets-italy_2026-12",
+      "rate": "3.5–8%",
+      "basis": "B (% of gross booking value)",
+      "cookieDays": 30,
+      "expectedEarningsPerBooking": "~$5.81 (avg order $72.66 at 8%)",
+      "status": "aktivan",
+      "lastPriceCheck": "2026-12-21"
+    },
+    {
+      "rank": 7,
+      "key": "airalo",
+      "brand": "Airalo",
+      "vertical": "Travel eSIM",
+      "offer": "Airalo Europe Regional eSIM",
+      "targetUrl": "https://www.airalo.com/europe-esim",
+      "affiliateLink": "https://airalo.tpo.lv/mpxvSZPD",
+      "subId": "site_links_airalo-europe_2026-12",
+      "rate": "12%",
+      "basis": "B (% of gross booking value)",
+      "cookieDays": 30,
+      "expectedEarningsPerBooking": "~$1.80 (avg order $15)",
+      "status": "aktivan",
+      "lastPriceCheck": "2026-12-21"
+    },
+    {
+      "rank": 8,
+      "key": "saily",
+      "brand": "Saily",
+      "vertical": "Travel eSIM",
+      "offer": "Saily Europe eSIM",
+      "targetUrl": "https://saily.com/esim-europe/",
+      "affiliateLink": "https://saily.tpo.lv/OGcjuWBd",
+      "subId": "site_links_saily-europe_2026-12",
+      "rate": "15%",
+      "basis": "B (% of booking amount)",
+      "cookieDays": 30,
+      "expectedEarningsPerBooking": "neproveren podatak",
+      "status": "aktivan",
+      "lastPriceCheck": "2026-12-21"
+    }
+  ],
+  "doNotUse": [
+    {
+      "key": "discovercars",
+      "brand": "DiscoverCars",
+      "vertical": "Car Rental",
+      "status": "ne koristiti",
+      "reason": "Rejected on Travelpayouts Project 621468; eligible to reapply after 2026-12-22",
+      "replacement": "localrent / autoeurope",
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "key": "getyourguide",
+      "brand": "GetYourGuide",
+      "vertical": "Tours & Activities",
+      "status": "ne koristiti",
+      "reason": "Rejected on Travelpayouts Project 621468; eligible to reapply after 2026-12-22",
+      "replacement": "tiqets / gocity",
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "key": "viator",
+      "brand": "Viator",
+      "vertical": "Tours & Activities",
+      "status": "ne koristiti",
+      "reason": "Rejected on Travelpayouts Project 621468; eligible to reapply after 2026-12-22",
+      "replacement": "tiqets / gocity",
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "key": "omio",
+      "brand": "Omio",
+      "vertical": "Trains / Buses / Ferries",
+      "status": "ne koristiti",
+      "reason": "Rejected on Travelpayouts Project 621468; eligible to reapply after 2026-12-22",
+      "replacement": "welcomepickups / kiwitaxi",
+      "lastChecked": "2026-12-21"
+    }
+  ]
+}
