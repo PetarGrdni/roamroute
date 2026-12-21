@@ -78,7 +78,7 @@
     var s22 = cfg.stay22;
     if (s22 && s22.enableNovaScript && s22.lmaid && s22.lmaid.indexOf("REPLACE_") !== 0) {
       window.Stay22 = window.Stay22 || {};
-      window.Stay22.params = { lmaID: s22.lmaid };
+      window.Stay22.params = { lmaID: s22.lmaid, aid: s22.aid || "roamroutetravel" };
       var s22Script = document.createElement("script");
       s22Script.src = "https://lma.stay22.com/letmeallez.js";
       s22Script.async = true;

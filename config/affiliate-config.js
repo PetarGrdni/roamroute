@@ -18,29 +18,26 @@ window.ROAMROUTE_CONFIG = {
 
   // 1. Travelpayouts IDs (find in Travelpayouts Dashboard -> Projects -> Tools)
   travelpayouts: {
-    markerId: "610329",       // e.g. "543210"
+    markerId: "610329",
     websiteProjectId: "621468",
     socialProjectId: "REPLACE_SOCIAL_PROJECT_ID",
-    // Paste your Travelpayouts Drive script URL here once verified in your dashboard:
-    // Example: "https://emrldtp.com/XXXXXX.js?t=YYYYYY"
     driveScriptUrl: "https://emrldtp.cc/NjIxNDY4.js?t=621468",
   },
 
   // 2. Stay22 ID (for hands-off hotel monetization via Nova; disable Drive Targeted Offers!)
   stay22: {
-    lmaid: "6b286fe5a8e2aeb7719176f4",       // e.g. "65f1234567890abcdef12345"
-    enableNovaScript: true,                       // Set true once lmaid is set
+    lmaid: "6b286fe5a8e2aeb7719176f4",
+    aid: "roamroutetravel",
+    enableNovaScript: true,
   },
 
   // 3. Brand Deep-Link Base URLs
-  // Replace with your exact Travelpayouts / Stay22 / direct affiliate deep links.
   // The script automatically appends &sub_id=<channel>_<dest>_<vertical>_<placement>_<brand>.
   brands: {
     discovercars: {
       name: "DiscoverCars",
       code: "dc",
       vertical: "car",
-      // Example TP deep link: "https://tp.media/r?marker=YOUR_MARKER&p=4481&u=https%3A%2F%2Fwww.discovercars.com%2F"
       baseUrl: "https://www.discovercars.com/",
       subIdParam: "sub_id",
     },
@@ -63,6 +60,20 @@ window.ROAMROUTE_CONFIG = {
       code: "eb",
       vertical: "car",
       baseUrl: "https://www.economybookings.com/",
+      subIdParam: "sub_id",
+    },
+    welcomepickups: {
+      name: "Welcome Pickups",
+      code: "wp",
+      vertical: "transfer",
+      baseUrl: "https://www.welcomepickups.com/",
+      subIdParam: "sub_id",
+    },
+    kiwitaxi: {
+      name: "Kiwitaxi",
+      code: "kt",
+      vertical: "transfer",
+      baseUrl: "https://kiwitaxi.com/",
       subIdParam: "sub_id",
     },
     getyourguide: {
