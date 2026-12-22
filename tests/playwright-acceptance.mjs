@@ -14,6 +14,7 @@ const CONTENT_PAGES = [
   "/links.html",
   "/guides/sicily-car-rental-guide.html",
   "/guides/sicily-car-rental-no-credit-card.html",
+  "/guides/crete-car-rental-no-credit-card.html",
   "/guides/amalfi-coast-day-trips-tickets.html",
   "/guides/index.html",
   "/guides/rome-go-city-vs-single-tickets.html",
