@@ -13,7 +13,10 @@ const CONTENT_PAGES = [
   "/privacy-policy.html",
   "/links.html",
   "/guides/sicily-car-rental-guide.html",
+  "/guides/sicily-car-rental-no-credit-card.html",
   "/guides/amalfi-coast-day-trips-tickets.html",
+  "/guides/index.html",
+  "/guides/rome-go-city-vs-single-tickets.html",
   "/guides/7-day-portugal-road-trip.html",
 ];
 
@@ -23,6 +26,7 @@ const MIME = {
   ".js": "application/javascript; charset=utf-8",
   ".json": "application/json; charset=utf-8",
   ".png": "image/png",
+  ".ico": "image/x-icon",
   ".svg": "image/svg+xml",
   ".xml": "application/xml",
   ".txt": "text/plain",

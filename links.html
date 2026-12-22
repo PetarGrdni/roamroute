@@ -5,20 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RoamRoute Booking Tools — Compare Europe Travel Partners</title>
   <meta name="description" content="Compare RoamRoute's 8 verified Europe booking partners: Localrent &amp; AutoEurope cars, Welcome Pickups &amp; Kiwitaxi transfers, Go City, Tiqets, Airalo &amp; Saily." />
+  <meta name="robots" content="max-image-preview:large" />
   <link rel="canonical" href="https://petargrdni.github.io/roamroute/links.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="RoamRoute" />
   <meta property="og:title" content="RoamRoute Booking Tools — Pick Your Europe Trip Tool" />
   <meta property="og:description" content="Low-deposit car rentals, fixed-price airport transfers, skip-the-line tickets & city passes, travel eSIMs & coastal hotel deals across Europe." />
   <meta property="og:url" content="https://petargrdni.github.io/roamroute/links.html" />
-  <meta property="og:image" content="https://petargrdni.github.io/roamroute/assets/og-roamroute.svg" />
+  <meta property="og:image" content="https://petargrdni.github.io/roamroute/assets/og-roamroute.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="RoamRoute Booking Tools — Pick Your Europe Trip Tool" />
   <meta name="twitter:description" content="Compare low-deposit Europe car rentals, airport transfers, skip-the-line tickets, city passes, eSIMs & hotel deals." />
-  <meta name="twitter:image" content="https://petargrdni.github.io/roamroute/assets/og-roamroute.svg" />
+  <meta name="twitter:image" content="https://petargrdni.github.io/roamroute/assets/og-roamroute.png" />
   <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/cro-sprint2.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -51,8 +55,8 @@
         <button type="button" class="lang-btn" id="lang-sr" data-lang="sr" aria-pressed="false">SR</button>
       </div>
     </div>
-    <h1 data-i18n="h1">Pick Your Europe Trip Tool</h1>
-    <p data-i18n="subtitle">Every active, verified booking tool from our TikTok, YouTube Shorts &amp; X threads — filtered for low deposits, fixed prices, and flexible cancellation.</p>
+    <h1 data-i18n="h1">Came from our video? Your exact trip links are here.</h1>
+    <p data-i18n="subtitle">Pick your destination below for verified low-deposit cars, fixed-price transfers, skip-the-line tickets, Europe eSIMs, and free-cancellation stays.</p>
     <div class="bio-trust-row" aria-label="Trust highlights">
       <span class="bio-trust-pill" data-i18n="pill1">Verified 2026-12-21</span>
       <span class="bio-trust-pill" data-i18n="pill2">Direct Partner Links</span>
@@ -60,11 +64,27 @@
     </div>
   </div>
 
-  <div class="disclosure-bar" style="margin-top:0; margin-bottom:16px;">
+  <div class="disclosure-bar disclosure-bar--compact" style="margin-top:0; margin-bottom:14px;">
     <strong data-i18n="discLabel">Affiliate Disclosure (FTC / § 5a UWG):</strong>
     <span data-i18n="discBody">Links below are commercial affiliate links — we may earn a commission at no extra cost to you.</span>
     <a href="affiliate-disclosure.html" data-i18n="discLink">Full disclosure</a> &middot;
     <a href="privacy-policy.html" data-i18n="privLink">Privacy Policy</a>.
+  </div>
+
+  <section class="dest-chips-wrap" aria-label="Filter booking tools by destination">
+    <p class="dest-chips-label" data-i18n="destLabel">Filter by destination:</p>
+    <div class="dest-chips" role="tablist" aria-label="Destination filters">
+      <button type="button" class="dest-chip is-active" data-dest-filter="all" role="tab" aria-selected="true">All</button>
+      <button type="button" class="dest-chip" data-dest-filter="sicily" role="tab" aria-selected="false">Sicily</button>
+      <button type="button" class="dest-chip" data-dest-filter="amalfi" role="tab" aria-selected="false">Amalfi &amp; Capri</button>
+      <button type="button" class="dest-chip" data-dest-filter="portugal" role="tab" aria-selected="false">Portugal</button>
+      <button type="button" class="dest-chip" data-dest-filter="rome" role="tab" aria-selected="false">Rome</button>
+    </div>
+  </section>
+
+  <div id="dest-bundle-banner" class="dest-bundle-banner" role="status" aria-live="polite">
+    <span id="dest-bundle-text"></span>
+    <a id="dest-bundle-link" href="#guides">Read guide &rarr;</a>
   </div>
 
   <nav class="intent-pills" aria-label="Jump to booking category">
@@ -91,59 +111,59 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <td><strong data-i18n="n1">City Passes (Rome &amp; EU)</strong></td>
-            <td>Go City</td>
-            <td data-i18n="w1">Bundle top landmarks &amp; tours in one pass</td>
-            <td><a class="quick-compare-cta" data-aff-brand="gocity" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://gocity.tpo.lv/vIgLkeXt" rel="sponsored nofollow noopener" target="_blank" data-i18n="c1">See Passes &rarr;</a></td>
-          </tr>
-          <tr>
+          <tr class="is-featured-row" data-dests="sicily amalfi">
             <td><strong data-i18n="n2">Low-Deposit Car Rental</strong></td>
-            <td>Localrent</td>
+            <td>Localrent <span class="badge-most-picked">Most picked</span></td>
             <td data-i18n="w2">Debit-card friendly, low/zero deposit, exact car photos</td>
-            <td><a class="quick-compare-cta" data-aff-brand="localrent" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://localrent.tpo.lv/yy4XFuMy" rel="sponsored nofollow noopener" target="_blank" data-i18n="c2">Check Cars &rarr;</a></td>
+            <td><a class="quick-compare-cta" data-aff-brand="localrent" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://localrent.tpo.lv/yy4XFuMy" rel="sponsored nofollow noopener" target="_blank" data-i18n="c2">See low-deposit cars &rarr;</a></td>
           </tr>
-          <tr>
+          <tr class="is-featured-row" data-dests="sicily amalfi portugal rome">
+            <td><strong data-i18n="n7">Europe eSIM (Option 1)</strong></td>
+            <td>Airalo <span class="badge-most-picked">Most picked</span></td>
+            <td data-i18n="w7">2-min install across 42 European countries before takeoff</td>
+            <td><a class="quick-compare-cta" data-aff-brand="airalo" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://airalo.tpo.lv/mpxvSZPD" rel="sponsored nofollow noopener" target="_blank" data-i18n="c7">Get Europe eSIM (2-min setup) &rarr;</a></td>
+          </tr>
+          <tr data-dests="sicily portugal rome">
             <td><strong data-i18n="n3">EU &amp; UK Airport Cars</strong></td>
             <td>AutoEurope</td>
-            <td data-i18n="w3">Compare major airport fleets across EU &amp; UK</td>
-            <td><a class="quick-compare-cta" data-aff-brand="autoeurope" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://autoeurope.tpo.lv/xJu2IyU4" rel="sponsored nofollow noopener" target="_blank" data-i18n="c3">Compare &rarr;</a></td>
+            <td data-i18n="w3">Compare major airport desks at CTA, PMO, LIS &amp; FAO</td>
+            <td><a class="quick-compare-cta" data-aff-brand="autoeurope" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://autoeurope.tpo.lv/xJu2IyU4" rel="sponsored nofollow noopener" target="_blank" data-i18n="c3">Compare airport desks &rarr;</a></td>
           </tr>
-          <tr>
-            <td><strong data-i18n="n4">Private Airport Transfer</strong></td>
-            <td>Welcome Pickups</td>
-            <td data-i18n="w4">Fixed price, flight tracking, English driver</td>
-            <td><a class="quick-compare-cta" data-aff-brand="welcomepickups" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://tpo.lv/JbEIB4Wu" rel="sponsored nofollow noopener" target="_blank" data-i18n="c4">See Price &rarr;</a></td>
-          </tr>
-          <tr>
-            <td><strong data-i18n="n5">Resort &amp; Van Transfers</strong></td>
-            <td>Kiwitaxi</td>
-            <td data-i18n="w5">Fixed-rate Naples, Amalfi &amp; family van rides</td>
-            <td><a class="quick-compare-cta" data-aff-brand="kiwitaxi" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://kiwitaxi.tpo.lv/dO6GO2lf" rel="sponsored nofollow noopener" target="_blank" data-i18n="c5">See Routes &rarr;</a></td>
-          </tr>
-          <tr>
+          <tr data-dests="amalfi rome">
             <td><strong data-i18n="n6">Skip-the-Line Tickets</strong></td>
             <td>Tiqets</td>
-            <td data-i18n="w6">Instant mobile entry for Italy &amp; EU landmarks</td>
-            <td><a class="quick-compare-cta" data-aff-brand="tiqets" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://tiqets.tpo.lv/kNPDKcE8" rel="sponsored nofollow noopener" target="_blank" data-i18n="c6">Get Tickets &rarr;</a></td>
+            <td data-i18n="w6">Instant mobile QR entry for Pompeii, Colosseum &amp; EU sites</td>
+            <td><a class="quick-compare-cta" data-aff-brand="tiqets" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://tiqets.tpo.lv/kNPDKcE8" rel="sponsored nofollow noopener" target="_blank" data-i18n="c6">Get skip-the-line tickets &rarr;</a></td>
           </tr>
-          <tr>
-            <td><strong data-i18n="n7">Europe eSIM (Option 1)</strong></td>
-            <td>Airalo</td>
-            <td data-i18n="w7">2-min install across 42 European countries</td>
-            <td><a class="quick-compare-cta" data-aff-brand="airalo" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://airalo.tpo.lv/mpxvSZPD" rel="sponsored nofollow noopener" target="_blank" data-i18n="c7">Get eSIM &rarr;</a></td>
+          <tr data-dests="amalfi rome portugal">
+            <td><strong data-i18n="n4">Private Airport Transfer</strong></td>
+            <td>Welcome Pickups</td>
+            <td data-i18n="w4">Fixed price, flight tracking, English driver (solo &amp; couples)</td>
+            <td><a class="quick-compare-cta" data-aff-brand="welcomepickups" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://tpo.lv/JbEIB4Wu" rel="sponsored nofollow noopener" target="_blank" data-i18n="c4">Check fixed transfer price &rarr;</a></td>
           </tr>
-          <tr>
+          <tr data-dests="amalfi">
+            <td><strong data-i18n="n5">Resort &amp; Van Transfers</strong></td>
+            <td>Kiwitaxi</td>
+            <td data-i18n="w5">Fixed-rate Naples &rarr; Amalfi vans for families &amp; groups</td>
+            <td><a class="quick-compare-cta" data-aff-brand="kiwitaxi" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://kiwitaxi.tpo.lv/dO6GO2lf" rel="sponsored nofollow noopener" target="_blank" data-i18n="c5">See Naples&ndash;Amalfi vans &rarr;</a></td>
+          </tr>
+          <tr data-dests="rome">
+            <td><strong data-i18n="n1">City Passes (Rome &amp; EU)</strong></td>
+            <td>Go City</td>
+            <td data-i18n="w1">Bundle top Rome landmarks &amp; tours in one digital pass</td>
+            <td><a class="quick-compare-cta" data-aff-brand="gocity" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://gocity.tpo.lv/vIgLkeXt" rel="sponsored nofollow noopener" target="_blank" data-i18n="c1">Compare Rome passes &rarr;</a></td>
+          </tr>
+          <tr data-dests="sicily amalfi portugal rome">
             <td><strong data-i18n="n8">Europe eSIM (Option 2)</strong></td>
             <td>Saily</td>
-            <td data-i18n="w8">Easy Europe eSIM data plans by Nord Security</td>
-            <td><a class="quick-compare-cta" data-aff-brand="saily" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://saily.tpo.lv/OGcjuWBd" rel="sponsored nofollow noopener" target="_blank" data-i18n="c8">View Plans &rarr;</a></td>
+            <td data-i18n="w8">Simple Europe eSIM data plans by Nord Security</td>
+            <td><a class="quick-compare-cta" data-aff-brand="saily" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://saily.tpo.lv/OGcjuWBd" rel="sponsored nofollow noopener" target="_blank" data-i18n="c8">View Saily Europe plans &rarr;</a></td>
           </tr>
-          <tr>
+          <tr data-dests="sicily amalfi portugal rome">
             <td><strong data-i18n="n9">Coastal Hotels</strong></td>
             <td>Booking.com</td>
-            <td data-i18n="w9">Free cancellation + parking filters (Stay22)</td>
-            <td><a class="quick-compare-cta" data-aff-brand="stay22_hotels" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://www.booking.com/" rel="sponsored nofollow noopener" target="_blank" data-i18n="c9">Find Stays &rarr;</a></td>
+            <td data-i18n="w9">Free cancellation + parking filters (Stay22 partner)</td>
+            <td><a class="quick-compare-cta" data-aff-brand="stay22_hotels" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="top_table" data-aff-placement-key="links_table" href="https://www.booking.com/" rel="sponsored nofollow noopener" target="_blank" data-i18n="c9">Hotels with free cancellation &rarr;</a></td>
           </tr>
         </tbody>
       </table>
@@ -153,7 +173,7 @@
 
   <div id="cars" class="bio-section-title" data-i18n="secCars">1. Car Rental (Low-Deposit &amp; Major EU/UK Airports)</div>
 
-  <a class="bio-link bio-link--featured" data-aff-brand="localrent" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_car" data-aff-placement-key="links_card" href="https://localrent.tpo.lv/yy4XFuMy" rel="sponsored nofollow noopener" target="_blank">
+  <a class="bio-link bio-link--featured" data-dests="sicily amalfi" data-aff-brand="localrent" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_car" data-aff-placement-key="links_card" href="https://localrent.tpo.lv/yy4XFuMy" rel="sponsored nofollow noopener" target="_blank">
     <div>
       <strong data-i18n="lrTitle">Localrent — Debit-Card &amp; Low-Deposit Italy &amp; Europe Cars</strong>
       <span data-i18n="lrDesc">No embossed credit card? Book vetted local agencies in Italy, Sicily, Greece &amp; Montenegro with exact car photos and transparent deposits.</span>
@@ -163,12 +183,12 @@
       </div>
     </div>
     <div class="bio-right">
-      <span class="bio-badge" data-i18n="badgeTop">Top Pick</span>
+      <span class="badge-most-picked" data-i18n="badgeTop">Most picked</span>
       <span class="bio-cta-chip" data-i18n="ctaDates">Check Dates &rarr;</span>
     </div>
   </a>
 
-  <a class="bio-link" data-aff-brand="autoeurope" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_car" data-aff-placement-key="links_card" href="https://autoeurope.tpo.lv/xJu2IyU4" rel="sponsored nofollow noopener" target="_blank">
+  <a class="bio-link" data-dests="sicily portugal rome" data-aff-brand="autoeurope" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_car" data-aff-placement-key="links_card" href="https://autoeurope.tpo.lv/xJu2IyU4" rel="sponsored nofollow noopener" target="_blank">
     <div>
       <strong data-i18n="aeTitle">AutoEurope (EU &amp; UK) — Compare Major Airport Fleets</strong>
       <span data-i18n="aeDesc">Ideal for major international airports (Lisbon, Rome, Milan, Munich, London) with clear excess coverage and free cancellation options.</span>
@@ -185,7 +205,7 @@
 
   <div id="transfers" class="bio-section-title" data-i18n="secTransfers">2. Airport Transfers (Fixed Price, No Meter Surprises)</div>
 
-  <a class="bio-link" data-aff-brand="welcomepickups" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_transfer" data-aff-placement-key="links_card" href="https://tpo.lv/JbEIB4Wu" rel="sponsored nofollow noopener" target="_blank">
+  <a class="bio-link" data-dests="amalfi rome portugal" data-aff-brand="welcomepickups" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_transfer" data-aff-placement-key="links_card" href="https://tpo.lv/JbEIB4Wu" rel="sponsored nofollow noopener" target="_blank">
     <div>
       <strong data-i18n="wpTitle">Welcome Pickups — Private Airport Transfers (Naples &amp; Europe)</strong>
       <span data-i18n="wpDesc">Pre-booked English-speaking driver waits at arrivals with live flight monitoring — ideal for Naples, Rome, Athens &amp; Lisbon.</span>
@@ -200,7 +220,7 @@
     </div>
   </a>
 
-  <a class="bio-link" data-aff-brand="kiwitaxi" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_transfer" data-aff-placement-key="links_card" href="https://kiwitaxi.tpo.lv/dO6GO2lf" rel="sponsored nofollow noopener" target="_blank">
+  <a class="bio-link" data-dests="amalfi" data-aff-brand="kiwitaxi" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_transfer" data-aff-placement-key="links_card" href="https://kiwitaxi.tpo.lv/dO6GO2lf" rel="sponsored nofollow noopener" target="_blank">
     <div>
       <strong data-i18n="ktTitle">Kiwitaxi — Fixed-Rate Resort &amp; Intercity Transfers</strong>
       <span data-i18n="ktDesc">Direct Naples Airport to Amalfi Coast, Sorrento &amp; Positano drop-offs with luggage space and child seats on request.</span>
@@ -217,7 +237,7 @@
 
   <div id="tours" class="bio-section-title" data-i18n="secTours">3. City Passes &amp; Skip-the-Line Landmark Tickets</div>
 
-  <a class="bio-link bio-link--featured" data-aff-brand="gocity" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_tour" data-aff-placement-key="links_card" href="https://gocity.tpo.lv/vIgLkeXt" rel="sponsored nofollow noopener" target="_blank">
+  <a class="bio-link bio-link--featured" data-dests="rome" data-aff-brand="gocity" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_tour" data-aff-placement-key="links_card" href="https://gocity.tpo.lv/vIgLkeXt" rel="sponsored nofollow noopener" target="_blank">
     <div>
       <strong data-i18n="gcTitle">Go City — Rome, Paris, London &amp; Barcelona Sightseeing Passes</strong>
       <span data-i18n="gcDesc">Bundle top attractions, museums, and guided tours on one digital pass instead of buying individual full-price tickets.</span>
@@ -232,7 +252,7 @@
     </div>
   </a>
 
-  <a class="bio-link" data-aff-brand="tiqets" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_tour" data-aff-placement-key="links_card" href="https://tiqets.tpo.lv/kNPDKcE8" rel="sponsored nofollow noopener" target="_blank">
+  <a class="bio-link" data-dests="amalfi rome" data-aff-brand="tiqets" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_tour" data-aff-placement-key="links_card" href="https://tiqets.tpo.lv/kNPDKcE8" rel="sponsored nofollow noopener" target="_blank">
     <div>
       <strong data-i18n="tiqTitle">Tiqets — Instant Mobile Landmark &amp; Museum Tickets (Italy &amp; EU)</strong>
       <span data-i18n="tiqDesc">Skip the box office at Pompeii, Colosseum, Vatican Museums, Pena Palace &amp; major European sites with smartphone entry.</span>
@@ -249,7 +269,7 @@
 
   <div id="esim" class="bio-section-title" data-i18n="secEsim">4. Instant Europe Travel eSIMs</div>
 
-  <a class="bio-link" data-aff-brand="airalo" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_esim" data-aff-placement-key="links_card" href="https://airalo.tpo.lv/mpxvSZPD" rel="sponsored nofollow noopener" target="_blank">
+  <a class="bio-link bio-link--featured" data-dests="sicily amalfi portugal rome" data-aff-brand="airalo" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_esim" data-aff-placement-key="links_card" href="https://airalo.tpo.lv/mpxvSZPD" rel="sponsored nofollow noopener" target="_blank">
     <div>
       <strong data-i18n="airTitle">Airalo — Instant Europe eSIM Data (Install Before Takeoff)</strong>
       <span data-i18n="airDesc">Land with Google Maps, ZTL camera warnings &amp; ride apps working in 2 minutes across 42 European countries.</span>
@@ -259,12 +279,12 @@
       </div>
     </div>
     <div class="bio-right">
-      <span class="bio-badge">eSIM</span>
-      <span class="bio-cta-chip" data-i18n="ctaPickPlan">Pick Plan &rarr;</span>
+      <span class="badge-most-picked">Most picked</span>
+      <span class="bio-cta-chip" data-i18n="ctaPickPlan">Get Europe eSIM &rarr;</span>
     </div>
   </a>
 
-  <a class="bio-link" data-aff-brand="saily" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_esim" data-aff-placement-key="links_card" href="https://saily.tpo.lv/OGcjuWBd" rel="sponsored nofollow noopener" target="_blank">
+  <a class="bio-link" data-dests="sicily amalfi portugal rome" data-aff-brand="saily" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_esim" data-aff-placement-key="links_card" href="https://saily.tpo.lv/OGcjuWBd" rel="sponsored nofollow noopener" target="_blank">
     <div>
       <strong data-i18n="slyTitle">Saily — Europe Travel eSIM (by Nord Security)</strong>
       <span data-i18n="slyDesc">Simple regional Europe data plans with one-app setup and built-in security features for travelers.</span>
@@ -281,7 +301,7 @@
 
   <div id="hotels" class="bio-section-title" data-i18n="secHotels">5. Coastal Hotels &amp; Flight Delay Protection</div>
 
-  <a class="bio-link" data-aff-brand="stay22_hotels" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_hotel" data-aff-placement-key="links_card" href="https://www.booking.com/" rel="sponsored nofollow noopener" target="_blank">
+  <a class="bio-link" data-dests="sicily amalfi portugal rome" data-aff-brand="stay22_hotels" data-aff-channel="soc" data-aff-dest="links" data-aff-placement="bio_hotel" data-aff-placement-key="links_card" href="https://www.booking.com/" rel="sponsored nofollow noopener" target="_blank">
     <div>
       <strong data-i18n="htlTitle">Booking.com — Flexible Coastal Hotels &amp; Stays (via Stay22)</strong>
       <span data-i18n="htlDesc">Filter for free parking &amp; free cancellation along Sicily, Amalfi, Sorrento, and Algarve routes.</span>
@@ -292,7 +312,7 @@
     </div>
     <div class="bio-right">
       <span class="bio-badge" data-i18n="badgeHotels">Hotels</span>
-      <span class="bio-cta-chip" data-i18n="ctaStays">Search Stays &rarr;</span>
+      <span class="bio-cta-chip" data-i18n="ctaStays">Hotels with free cancellation &rarr;</span>
     </div>
   </a>
 
@@ -303,13 +323,20 @@
 
   <div id="guides" class="bio-section-title" data-i18n="secGuides">6. Free 2026 Flagship Guides</div>
 
-  <a class="bio-link" href="guides/sicily-car-rental-guide.html">
-    <div><strong>Sicily Car Rental Guide (2026)</strong><span>Localrent vs AutoEurope — Avoiding €1,500+ Deposit Traps</span></div>
+  <a class="bio-link" href="guides/rome-go-city-vs-single-tickets.html">
+        <div>
+          <strong>Go City Rome vs. Single Tickets (2027)</strong>
+          <span>3-Day Break-Even Math: Explorer vs. All-Inclusive vs. Tiqets</span>
+        </div>
+        <span class="guide-arrow">Read Guide</span>
+      </a>
+      <a class="bio-link" href="guides/sicily-car-rental-guide.html">
+    <div><strong>Sicily Car Rental Guide (2027)</strong><span>Localrent vs AutoEurope — Avoiding €1,500+ Deposit Traps</span></div>
     <span class="bio-badge" data-i18n="badgeGuide">Read Guide</span>
   </a>
 
   <a class="bio-link" href="guides/amalfi-coast-day-trips-tickets.html">
-    <div><strong>Amalfi Coast &amp; Capri Day Trips (2026)</strong><span>Why Driving Fails + Tiqets, Go City &amp; Fixed-Price Transfers</span></div>
+    <div><strong>Amalfi Coast &amp; Capri Day Trips (2027)</strong><span>Why Driving Fails + Tiqets Mobile Tickets &amp; Fixed-Price Transfers</span></div>
     <span class="bio-badge" data-i18n="badgeGuide2">Read Guide</span>
   </a>
 
@@ -334,7 +361,7 @@
       <div>
         <h4>Flagship Guides</h4>
         <ul>
-          <li><a href="guides/sicily-car-rental-guide.html">Sicily Car Rental Guide (2026)</a></li>
+          <li><a href="guides/sicily-car-rental-guide.html">Sicily Car Rental Guide (2027)</a></li>
           <li><a href="guides/amalfi-coast-day-trips-tickets.html">Amalfi Coast &amp; Capri Day Trips</a></li>
           <li><a href="guides/7-day-portugal-road-trip.html">7-Day Portugal Road Trip</a></li>
           <li><a href="links.html">Quick Booking Tools (/links)</a></li>
@@ -510,6 +537,91 @@
     if (btnEn) btnEn.addEventListener("click", function () { applyLang("en", true); });
     if (btnSr) btnSr.addEventListener("click", function () { applyLang("sr", true); });
   });
+})();
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var BUNDLES = {
+    sicily: {
+      text: "Sicily Trip Bundle: low-deposit cars (Localrent), CTA/PMO airport desks (AutoEurope), Europe eSIM & free-cancellation hotels.",
+      linkText: "Read Sicily Car Rental Guide →",
+      href: "guides/sicily-car-rental-guide.html"
+    },
+    amalfi: {
+      text: "Amalfi & Capri Bundle: Pompeii skip-the-line tickets (Tiqets), fixed-price Naples transfers (Welcome Pickups / Kiwitaxi), eSIM & coastal hotels.",
+      linkText: "Read Amalfi Coast Guide →",
+      href: "guides/amalfi-coast-day-trips-tickets.html"
+    },
+    portugal: {
+      text: "Portugal 7-Day Bundle: Lisbon & Faro cars (AutoEurope), Europe eSIM & Lisbon/Algarve free-cancellation stays.",
+      linkText: "Read 7-Day Portugal Guide →",
+      href: "guides/7-day-portugal-road-trip.html"
+    },
+    rome: {
+      text: "Rome City Bundle: Go City passes, Tiqets skip-the-line landmarks, fixed-price airport transfers, eSIM & central hotels.",
+      linkText: "Read Go City Rome Guide →",
+      href: "guides/rome-go-city-vs-single-tickets.html"
+    }
+  };
+
+  function applyDestFilter(dest, updateHash) {
+    var key = BUNDLES[dest] ? dest : "all";
+    var chips = document.querySelectorAll(".dest-chip[data-dest-filter]");
+    for (var i = 0; i < chips.length; i++) {
+      var isMatch = chips[i].getAttribute("data-dest-filter") === key;
+      chips[i].classList.toggle("is-active", isMatch);
+      chips[i].setAttribute("aria-selected", isMatch ? "true" : "false");
+    }
+
+    var items = document.querySelectorAll("[data-dests]");
+    for (var j = 0; j < items.length; j++) {
+      var list = (items[j].getAttribute("data-dests") || "").split(/\s+/);
+      var visible = key === "all" || list.indexOf(key) !== -1;
+      items[j].classList.toggle("is-filtered-out", !visible);
+    }
+
+    var banner = document.getElementById("dest-bundle-banner");
+    var bannerText = document.getElementById("dest-bundle-text");
+    var bannerLink = document.getElementById("dest-bundle-link");
+    if (banner && bannerText && bannerLink) {
+      if (key !== "all" && BUNDLES[key]) {
+        bannerText.textContent = BUNDLES[key].text;
+        bannerLink.textContent = BUNDLES[key].linkText;
+        bannerLink.setAttribute("href", BUNDLES[key].href);
+        banner.classList.add("is-visible");
+      } else {
+        banner.classList.remove("is-visible");
+      }
+    }
+
+    if (updateHash && window.history && window.history.replaceState) {
+      var nextHash = key === "all" ? "" : "#" + key;
+      window.history.replaceState(null, "", window.location.pathname + window.location.search + nextHash);
+    }
+  }
+
+  function syncFromHash() {
+    var raw = (window.location.hash || "").replace(/^#/, "").toLowerCase();
+    if (BUNDLES[raw]) {
+      applyDestFilter(raw, false);
+    } else if (raw === "all") {
+      applyDestFilter("all", false);
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var chips = document.querySelectorAll(".dest-chip[data-dest-filter]");
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].addEventListener("click", function () {
+        applyDestFilter(this.getAttribute("data-dest-filter"), true);
+      });
+    }
+    syncFromHash();
+  });
+
+  window.addEventListener("hashchange", syncFromHash);
 })();
 </script>
 </body>
