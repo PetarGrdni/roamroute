@@ -12,19 +12,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Decode and verify
+      - name: Decode, verify, commit
         run: |
+          set -e
           mkdir -p assets/downloads
           base64 -d _tmp_bin/europe-self-drive-survival-kit.pdf.b64 > assets/downloads/europe-self-drive-survival-kit.pdf
           base64 -d _tmp_bin/og-roamroute.png.b64 > assets/og-roamroute.png
           base64 -d _tmp_bin/favicon.ico.b64 > favicon.ico
-          echo "65d71a1af6aa7a3964b8131c7b09030f51817a8895d6c59998f47d17454e7be3  assets/downloads/europe-self-drive-survival-kit.pdf" > sums
-          echo "dbc995dfccaf0d47671b6385c0adfbe22b2e923e6daf8cec104beb67c25f6b07  assets/og-roamroute.png" >> sums
-          echo "ce8a8524c6ca1311295f460c850fa76696d7bf6fb607aa4d97c87da4fbd4fb08  favicon.ico" >> sums
-          sha256sum -c sums && rm sums
-          rm -rf _tmp_bin .github/workflows/unpack-binaries.yml
-      - name: Commit
-        run: |
+          sha256sum assets/downloads/europe-self-drive-survival-kit.pdf assets/og-roamroute.png favicon.ico
+          echo "65d71a1af6aa7a3964b8131c7b09030f51817a8895d6c59998f47d17454e7be3  assets/downloads/europe-self-drive-survival-kit.pdf" > /tmp/sums
+          echo "dbc995dfccaf0d47671b6385c0adfbe22b2e923e6daf8cec104beb67c25f6b07  assets/og-roamroute.png" >> /tmp/sums
+          echo "ce8a8524c6ca1311295f460c850fa76696d7bf6fb607aa4d97c87da4fbd4fb08  favicon.ico" >> /tmp/sums
+          sha256sum -c /tmp/sums
+          rm -rf _tmp_bin
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
