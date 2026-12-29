@@ -236,7 +236,7 @@
       <a class="btn btn-primary" href="#get-kit">Get the Free Survival Kit PDF &darr;</a>
       <a class="btn btn-secondary" href="guides/sicily-car-rental-guide.html">Read the Sicily Rental Guide</a>
     </div>
-    <p class="hero-meta">Instant email delivery &bull; Print on 2 double-sided sheets or save to your phone &bull; €0, zero spam</p>
+    <p class="hero-meta">Direct PDF download &bull; Print on 2 double-sided sheets or save to your phone &bull; €0, zero spam</p>
   </div>
 </section>
 
@@ -292,53 +292,18 @@
     </div>
 
     <aside id="get-kit" class="optin-card" aria-labelledby="optin-heading">
-      <h2 id="optin-heading">Send Me the Free 4-Page PDF</h2>
-      <p class="sub">Enter your email below and we'll send the <strong>Europe Self-Drive Survival Kit</strong> immediately, plus 2 short follow-up notes on rental deposit savings and route planning.</p>
+      <h2 id="optin-heading">Download the Free 4-Page PDF</h2>
+      <p class="sub">Get the <strong>Europe Self-Drive Survival Kit</strong> directly as a PDF. No email address is needed.</p>
 
-      <!-- =================================================================
-           BREVO FREE EMBED SLOT (RECOMMENDED — €0 UP TO 300 EMAILS/DAY)
-           Replace the fallback form block below with your Brevo HTML embed
-           snippet once your form is created in Brevo.
-           ================================================================= -->
-      <!-- PASTE BREVO / FORMSPREE / WEB3FORMS / TALLY EMBED HERE -->
-      <!-- Tip: keep the instant-download button below in place even after the embed is live. -->
-      <form id="roamroute-optin-form" action="" method="post" novalidate>
-        <div class="form-field">
-          <label for="subscriber-email">Email address *</label>
-          <input id="subscriber-email" name="EMAIL" type="email" required placeholder="you@example.com" autocomplete="email" />
-        </div>
-        <div class="form-field">
-          <label for="subscriber-destination">Where are you driving? (optional)</label>
-          <select id="subscriber-destination" name="DESTINATION">
-            <option value="">Select a region...</option>
-            <option value="Italy">Italy (Sicily / Mainland)</option>
-            <option value="Portugal">Portugal (Lisbon &amp; Algarve)</option>
-            <option value="Spain">Spain</option>
-            <option value="Multi-country">Multi-country Europe</option>
-          </select>
-        </div>
-        <button type="submit" class="optin-submit">Send Me the Free Survival Kit PDF &rarr;</button>
-        <div id="optin-status" class="form-status" role="status" aria-live="polite"></div>
-      </form>
-      <!-- END BREVO / FORMSPREE / WEB3FORMS / TALLY EMBED -->
-
-      <a class="optin-submit" id="instant-download" href="assets/downloads/europe-self-drive-survival-kit.pdf" download style="display:block; text-align:center; text-decoration:none; margin-top:12px; background:#1f7a4d;">
-        &#11015; Instant Free Download (PDF, 4 pages)
+      <a class="optin-submit" id="instant-download" href="assets/downloads/europe-self-drive-survival-kit.pdf" download style="display:block; text-align:center; text-decoration:none; background:#1f7a4d;">
+        &#11015; Download the Free Survival Kit (PDF, 4 pages)
       </a>
       <p class="form-note" style="text-align:center; margin-top:8px;">
-        Prefer instant download without email? <a href="assets/downloads/europe-self-drive-survival-kit.pdf" target="_blank" rel="noopener">Grab the PDF here</a>.
+        The file saves to your device. <a href="assets/downloads/europe-self-drive-survival-kit.pdf" target="_blank" rel="noopener">Or open the PDF in a new tab</a>.
       </p>
 
-      <!-- =================================================================
-           ALTERNATIVE €0 OPTION: GUMROAD PAY-WHAT-YOU-WANT (€0) BUTTON
-           Uncomment this block and hide the form above if you prefer Gumroad:
-           <a class="optin-submit" style="display:block; text-align:center; text-decoration:none; margin-top:10px;" href="https://YOUR-GUMROAD-USERNAME.gumroad.com/l/europe-self-drive-survival-kit" target="_blank" rel="noopener">
-             Get the Free PDF via Gumroad (€0) &rarr;
-           </a>
-           ================================================================= -->
-
       <p class="form-note">
-        <strong>Privacy &amp; No-Spam Promise:</strong> We only send your PDF plus 2 helpful Europe road-trip emails. Unsubscribe in 1 click anytime. Read our <a href="privacy-policy.html">Privacy Policy</a> and <a href="affiliate-disclosure.html">Affiliate Disclosure</a>.
+        <strong>Privacy:</strong> This download does not ask for your email address and does not sign you up for any emails. Read our <a href="privacy-policy.html">Privacy Policy</a> and <a href="affiliate-disclosure.html">Affiliate Disclosure</a>.
       </p>
     </aside>
   </div>
@@ -410,27 +375,6 @@
   </div>
 </div>
 
-<script>
-  (function () {
-    var form = document.getElementById("roamroute-optin-form");
-    var status = document.getElementById("optin-status");
-    if (!form || !status) return;
-    form.addEventListener("submit", function (e) {
-      if (!form.getAttribute("action")) {
-        e.preventDefault();
-        var emailInput = document.getElementById("subscriber-email");
-        if (!emailInput || !emailInput.value || emailInput.value.indexOf("@") === -1) {
-          status.textContent = "Please enter a valid email address.";
-          status.style.display = "block";
-          return;
-        }
-        status.innerHTML = 'Thanks! Your download is starting. If it does not, <a href="assets/downloads/europe-self-drive-survival-kit.pdf" target="_blank" rel="noopener">open the 4-page Survival Kit PDF here &rarr;</a>';
-        try { var a = document.createElement("a"); a.href = "assets/downloads/europe-self-drive-survival-kit.pdf"; a.setAttribute("download", ""); document.body.appendChild(a); a.click(); a.remove(); } catch (err) { window.location.href = "assets/downloads/europe-self-drive-survival-kit.pdf"; }
-        status.style.display = "block";
-      }
-    });
-  })();
-</script>
 <script src="config/affiliate-config.js" defer></script>
 <script src="config/analytics-config.js" defer></script>
 <script src="js/analytics.js" defer></script>
